@@ -186,3 +186,5 @@ Both workflows:
 Use responsibly and follow YouTube API Terms and OpenAI policies. You are responsible for content posted by this tool.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
