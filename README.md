@@ -184,3 +184,5 @@ Both workflows:
 ## Disclaimer
 
 Use responsibly and follow YouTube API Terms and OpenAI policies. You are responsible for content posted by this tool.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
